@@ -5,6 +5,10 @@
 <h1 align="center">DeLorean's Batocera Pflegecenter</h1>
 
 <p align="center">
+  <b>Deutsch</b> · <a href="README.en.md">English</a> · <a href="README.it.md">Italiano</a>
+</p>
+
+<p align="center">
   <b>Prüfen · Reparieren · NAS einrichten · Spielstände sichern · Aufräumen</b><br>
   Alles in einem Programm, direkt in Batocera, ohne Konsole und ohne Konfigurationsdateien von Hand.<br>
   <i>Deutsch · English · Italiano — Version 1.0 — Created by DeLorean23</i>
@@ -23,7 +27,7 @@ Das Pflegecenter ist ein Programm für den **Ports-Bereich von Batocera**. Du st
 - Es **macht nichts heimlich**. Vor jeder Änderung gibt es eine Rückfrage, eine Sicherung und eine Rückgängig-Möglichkeit.
 
 <p align="center">
-  <img src="screenshots/02_hauptmenue.png" width="720" alt="Hauptmenü">
+  <img src="screenshots/de/02_hauptmenue.png" width="720" alt="Hauptmenü">
 </p>
 
 ## Die wichtigsten Vorteile
@@ -49,7 +53,7 @@ Das Pflegecenter ist ein Programm für den **Ports-Bereich von Batocera**. Du st
 > Das Tool ändert nichts, bevor du es bestätigst. Der **Schnelltest** liest nur und verändert nichts.
 
 <p align="center">
-  <img src="screenshots/01_sprache.png" width="520" alt="Sprachauswahl">
+  <img src="screenshots/de/01_sprache.png" width="520" alt="Sprachauswahl">
 </p>
 
 ### Bedienung
@@ -79,7 +83,7 @@ Bei **jeder Zeile** öffnest du mit A die Details, und zu jedem Problem gibt es 
 Unter **Einzelne Prüfungen** kannst du gezielt eine Gruppe starten: Spiele und Dateien (BIOS, ROM-Ordner, Emulatoren), Netzwerk und NAS (Netzwerk, Netplay, NAS-Verbindung), System und Fehler (System-Info, Platten, Rechte, Logs) sowie Tests für Grafik, Sound und Controller.
 
 <p align="center">
-  <img src="screenshots/03_schnelltest.png" width="720" alt="Schnelltest mit Ampel-Ergebnis">
+  <img src="screenshots/de/03_schnelltest.png" width="720" alt="Schnelltest mit Ampel-Ergebnis">
 </p>
 
 ### 2. BIOS prüfen: was fehlt, was liegt falsch
@@ -96,8 +100,8 @@ Zu jedem System siehst du genau, welche Datei in welchen Ordner gehört. Der Lö
 > Das Tool lädt **niemals** BIOS-Dateien herunter und verändert sie auch nicht. Es sagt dir nur, was fehlt.
 
 <p align="center">
-  <img src="screenshots/05_bios_liste.png" width="48%" alt="BIOS-Prüfung">
-  <img src="screenshots/06_bios_loesung.png" width="48%" alt="Lösungsweg zur BIOS-Datei">
+  <img src="screenshots/de/05_bios_liste.png" width="48%" alt="BIOS-Prüfung">
+  <img src="screenshots/de/06_bios_loesung.png" width="48%" alt="Lösungsweg zur BIOS-Datei">
 </p>
 
 *(Die Beispiele zeigen ein Batocera ohne BIOS-Dateien. Auf deinem Gerät siehst du, was bei dir fehlt.)*
@@ -118,8 +122,8 @@ Das Tool **testet die Verbindung wirklich**, bevor es etwas einträgt. Danach sc
 Nach der Änderung fragt das Tool, ob Batocera **sauber ganz neu gestartet** werden soll. Es wird immer das komplette System neu gestartet, nie nur die Oberfläche.
 
 <p align="center">
-  <img src="screenshots/07_rom_speicher.png" width="48%" alt="ROM-Speicher einrichten">
-  <img src="screenshots/08_nas_formular.png" width="48%" alt="NAS-Formular (Beispieldaten)">
+  <img src="screenshots/de/07_rom_speicher.png" width="48%" alt="ROM-Speicher einrichten">
+  <img src="screenshots/de/08_nas_formular.png" width="48%" alt="NAS-Formular (Beispieldaten)">
 </p>
 
 *(Im Bild stehen nur Beispieldaten.)*
@@ -134,7 +138,7 @@ Du weißt die Adresse deines NAS nicht? Kein Problem. Das Pflegecenter **durchsu
 - Mit einem Klick auf eine Freigabe oder einen Ordner **füllt das Tool das NAS-Formular aus**. Du musst nur noch bestätigen und tippst keine IP-Adresse ab.
 
 <p align="center">
-  <img src="screenshots/09_netzwerk_scan.png" width="720" alt="Netzwerk durchsuchen (Beispielgeräte)">
+  <img src="screenshots/de/09_netzwerk_scan.png" width="720" alt="Netzwerk durchsuchen (Beispielgeräte)">
 </p>
 
 ### 5. Spielstände sichern und wieder einspielen
@@ -144,8 +148,8 @@ Der **Spielstand-Manager** zeigt alle Systeme mit Spielständen und sichert sie 
 Du wählst immer selbst, **wohin** gesichert wird: USB-Stick, NAS oder ein anderer Ordner.
 
 <p align="center">
-  <img src="screenshots/11_spielstaende.png" width="48%" alt="Spielstand-Manager">
-  <img src="screenshots/12_spielstaende_ziel.png" width="48%" alt="Ziel für das Backup wählen">
+  <img src="screenshots/de/11_spielstaende.png" width="48%" alt="Spielstand-Manager">
+  <img src="screenshots/de/12_spielstaende_ziel.png" width="48%" alt="Ziel für das Backup wählen">
 </p>
 
 #### Warum Backups auf USB-Stick oder NAS?
@@ -159,7 +163,7 @@ Sicherungen von Batocera-Startdateien legt das Tool **zusätzlich auf der Boot-P
 Unter **Backups verwalten** siehst du alles an einem Ort: Spielstand-Backups, Boot-Sicherungen, Rückgängig-Sicherungen, Berichte und den Papierkorb, jeweils mit Größe, Datum und Ort. Du wählst aus, was gelöscht werden soll. Das Tool fragt vorher nach, denn **endgültig Gelöschtes ist nicht rückgängig zu machen**.
 
 <p align="center">
-  <img src="screenshots/13_backup_manager.png" width="720" alt="Backups verwalten">
+  <img src="screenshots/de/13_backup_manager.png" width="720" alt="Backups verwalten">
 </p>
 
 ### 7. Aufräum-Scanner: verwaiste Dateien finden und sicher löschen
@@ -178,12 +182,12 @@ Mit der Zeit sammeln sich **Bilder, Videos und Handbücher** an, deren Spiel lä
 - Alles geht erst in den **Papierkorb**. Erst danach entscheidest du, ob du ihn leerst.
 
 <p align="center">
-  <img src="screenshots/14_scanner_uebersicht.png" width="48%" alt="Aufräum-Scanner: Übersicht">
-  <img src="screenshots/15_scanner_liste_vorschau.png" width="48%" alt="Liste mit Vorschau">
+  <img src="screenshots/de/14_scanner_uebersicht.png" width="48%" alt="Aufräum-Scanner: Übersicht">
+  <img src="screenshots/de/15_scanner_liste_vorschau.png" width="48%" alt="Liste mit Vorschau">
 </p>
 <p align="center">
-  <img src="screenshots/16_scanner_filter_video.png" width="48%" alt="Filter: nur Videos">
-  <img src="screenshots/17_scanner_bestaetigung.png" width="48%" alt="Zusammenfassung vor dem Aufräumen">
+  <img src="screenshots/de/16_scanner_filter_video.png" width="48%" alt="Filter: nur Videos">
+  <img src="screenshots/de/17_scanner_bestaetigung.png" width="48%" alt="Zusammenfassung vor dem Aufräumen">
 </p>
 
 ### 8. Logs ansehen
@@ -191,7 +195,7 @@ Mit der Zeit sammeln sich **Bilder, Videos und Handbücher** an, deren Spiel lä
 Statt SSH und Konsole: **Alle Logdateien von Batocera** lassen sich im Tool lesen, mit Blättern und **Suche**. Auffällige Dateien stehen oben, Fehler sind rot markiert. **Passwörter sind verdeckt.**
 
 <p align="center">
-  <img src="screenshots/18_logs_liste.png" width="720" alt="Logdateien">
+  <img src="screenshots/de/18_logs_liste.png" width="720" alt="Logdateien">
 </p>
 
 ### 9. Bericht und Fehler online suchen
@@ -214,7 +218,7 @@ Unter **Modifikation** änderst du Batocera, jedes Mal mit Sicherung und Rückg�
 Das Pflegecenter lässt sich **restlos entfernen**. Vor der Entscheidung steht genau da, was **gelöscht wird** (Programm, Ports-Eintrag mit Cover, Einstellungen, Zwischenspeicher) und was **bleibt** (deine Backups, ROMs, Spielstände, BIOS-Dateien). Auf Wunsch bleiben deine Backups erhalten.
 
 <p align="center">
-  <img src="screenshots/20_deinstallieren.png" width="720" alt="Deinstallieren">
+  <img src="screenshots/de/20_deinstallieren.png" width="720" alt="Deinstallieren">
 </p>
 
 ---
